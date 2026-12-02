@@ -28,6 +28,8 @@ author_profile: false
 
 * 2026.07-present, 潘金鑫, Jinxin Pan is working on the dynamic buckling and fracture of slender solids.
 
+* 2026.11-present, Shresht Jain, Shresht is working on the dynamics of slender structures.
+
 <hr>
 <h3>博士研究生 Graduate Students</h3> 
 
