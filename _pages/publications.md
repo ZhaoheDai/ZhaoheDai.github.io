@@ -40,7 +40,7 @@ author_profile: false
 <hr>
 <h3>2027</h3>
 
-<li><p><u>W. Zheng</u>, L. Lin, <u>Z. Dai</u>*. <a href="https://doi.org/10.1016/j.eml.2026.102538" style="text-decoration:none;color:gray;">Contact angles and elastocapillary deformation of clamped thin elastic films</a>. <b>Theoretical and Applied Mechanics Letters</b> (2027) <a href="http://zhaohedai.github.io/files/2027_TAML.pdf"><i class="fa fa-file-pdf-o" style="font-size:16px;color:black"></i></a></p></li>
+<li><p><u>W. Zheng</u>, L. Lin, <u>Z. Dai</u>*. <a href="https://doi.org/10.1016/j.taml.2026.100778" style="text-decoration:none;color:#DE3163;">Contact angles and elastocapillary deformation of clamped thin elastic films</a>. <b>Theoretical and Applied Mechanics Letters</b> (2027) <a href="http://zhaohedai.github.io/files/2027_TAML.pdf"><i class="fa fa-file-pdf-o" style="font-size:16px;color:black"></i></a></p></li>
 <p style="text-align:center;"><img src="/images/publications/2027_TAML.png" width="400"></p>
 
 <li><p>S. Gupta, <u>Z. Dai</u>, K. Khare*. <a href="https://doi.org/10.1016/j.jcis.2026.142109" style="text-decoration:none;color:#DE3163;">Liquid Bridges on Lubricated Surfaces: A Counterintuitive Interplay of Liquid Pressure and Thin-Film Dynamics.</a> <b>Journal of Colloid And Interface Science</b> 732, 142109 (2027) <a href="http://zhaohedai.github.io/files/2027_JCIS"><i class="fa fa-file-pdf-o" style="font-size:16px;color:black"></i></a></p></li> 
